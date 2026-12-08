@@ -8,7 +8,7 @@
    Indsæt adressen, fx "https://store.steampowered.com/app/1234560/Blindsens/".
    Så bliver alle «Coming to Steam» til en lime «Wishlist on Steam»-knap.
    ================================================================ */
-var STEAM_URL = "";
+var STEAM_URL = "https://store.steampowered.com/app/5624880/Blindsens/";
 
 var d = document, H = d.documentElement;
 var RM = !!(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches);
