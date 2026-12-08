@@ -60,7 +60,7 @@ b,strong{font-weight:600;color:var(--t1)}
 .btn.pri:active{transform:scale(.97)}
 .btn svg{transition:transform .45s var(--e-out)}
 .btn:hover svg{transform:translateX(2px)}
-.btn.sec{color:var(--t1);border-color:var(--ln3)}
+.btn.sec{color:var(--t1);border-color:var(--ln3);padding-block:0}
 .btn.sec:hover{border-color:var(--t1)}
 .btn.sm{height:40px;padding:0 18px;font-size:14px}
 .steam{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 4px;font:500 15px/1 var(--fb);color:var(--t2);white-space:nowrap}
